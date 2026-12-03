@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-02T04:02:25Z",
+  "last_updated": "2026-12-03T08:44:10Z",
   "source": "hevy",
   "athlete_stats": {
-    "total_workouts": 196,
-    "total_volume_kg": 896798.8,
-    "total_volume_lbs": 1977100.6,
-    "total_sets": 3951,
-    "total_reps": 38481,
-    "total_duration_seconds": 513231,
-    "total_duration_display": "142h 33m",
-    "total_prs": 270,
+    "total_workouts": 197,
+    "total_volume_kg": 902018.0,
+    "total_volume_lbs": 1988606.9,
+    "total_sets": 3967,
+    "total_reps": 38624,
+    "total_duration_seconds": 515827,
+    "total_duration_display": "143h 17m",
+    "total_prs": 274,
     "muscle_group_sets": {
       "full_body": 149,
       "chest": 784,
@@ -20,11 +20,11 @@
       "hamstrings": 174,
       "quadriceps": 167,
       "lower_back": 20,
-      "upper_back": 1019,
-      "lats": 970,
-      "traps": 177,
-      "biceps": 1594,
-      "forearms": 1068,
+      "upper_back": 1031,
+      "lats": 982,
+      "traps": 180,
+      "biceps": 1610,
+      "forearms": 1082,
       "neck": 145,
       "calves": 56,
       "abductors": 3,
@@ -64,7 +64,7 @@
       "Push but like barely": 1,
       "Afternoon workout \ud83d\udcaa": 1,
       "Back at lunch": 1,
-      "Back n Biceps": 9,
+      "Back n Biceps": 10,
       "Back n Biceps w Roommate": 1
     }
   },
@@ -70433,6 +70433,320 @@
           "total_volume_lbs": 352.5,
           "max_weight_kg": 4.535929094356398,
           "max_weight_lbs": 10.0
+        }
+      ]
+    },
+    {
+      "id": "a19d86a7-ef96-4bf6-8445-b0bdba653355",
+      "name": "Back n Biceps",
+      "date": "2026-12-02",
+      "year": 2026,
+      "month": 12,
+      "day_of_week": "Wednesday",
+      "start_time": "2026-12-02T17:07:54",
+      "end_time": "2026-12-02T17:51:10",
+      "duration_seconds": 2596,
+      "duration_display": "43m 16s",
+      "exercise_count": 6,
+      "total_sets": 16,
+      "total_reps": 143,
+      "total_volume_kg": 5219.2,
+      "total_volume_lbs": 11506.4,
+      "pr_count": 4,
+      "muscle_groups_hit": {
+        "upper_back": 12,
+        "lats": 12,
+        "biceps": 16,
+        "forearms": 14,
+        "traps": 3
+      },
+      "exercises": [
+        {
+          "title": "Bent Over Row (Barbell)",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "barbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 1837.1,
+          "total_volume_lbs": 4050.0,
+          "max_weight_kg": 61.235042773811365,
+          "max_weight_lbs": 135.0
+        },
+        {
+          "title": "Pull Up",
+          "muscle_group": "lats",
+          "other_muscles": [
+            "upper_back",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "reps_only",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 8,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 7,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 5,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 20,
+          "total_volume_kg": 0,
+          "total_volume_lbs": 0.0,
+          "max_weight_kg": 0,
+          "max_weight_lbs": 0.0
+        },
+        {
+          "title": "Seated Cable Row - Bar Wide Grip",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "traps",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": [
+                {
+                  "type": "best_weight",
+                  "value": 58.96707822663317
+                },
+                {
+                  "type": "best_volume",
+                  "value": 589.6707822663317
+                },
+                {
+                  "type": "best_1rm",
+                  "value": 78.62277096884422
+                }
+              ]
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 1769.0,
+          "total_volume_lbs": 3900.0,
+          "max_weight_kg": 58.96707822663317,
+          "max_weight_lbs": 130.0
+        },
+        {
+          "title": "Seated Cable Row - V Grip (Cable)",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 45.35929094356398,
+              "weight_lbs": 100.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 8,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 64.99986392212718,
+              "weight_lbs": 143.3,
+              "reps": 5,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 23,
+          "total_volume_kg": 1250.3,
+          "total_volume_lbs": 2756.5,
+          "max_weight_kg": 64.99986392212718,
+          "max_weight_lbs": 143.3
+        },
+        {
+          "title": "Seated Incline Curl (Dumbbell)",
+          "muscle_group": "biceps",
+          "other_muscles": [],
+          "equipment_category": "dumbbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 9.071858188712795,
+              "weight_lbs": 20.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 9.071858188712795,
+              "weight_lbs": 20.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 2,
+          "total_reps": 20,
+          "total_volume_kg": 181.4,
+          "total_volume_lbs": 400.0,
+          "max_weight_kg": 9.071858188712795,
+          "max_weight_lbs": 20.0
+        },
+        {
+          "title": "Seated Incline Hammer Curl (Dumbbell)",
+          "muscle_group": "biceps",
+          "other_muscles": [
+            "forearms"
+          ],
+          "equipment_category": "dumbbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 9.071858188712795,
+              "weight_lbs": 20.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": [
+                {
+                  "type": "best_volume",
+                  "value": 90.71858188712795
+                }
+              ]
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 9.071858188712795,
+              "weight_lbs": 20.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 2,
+          "total_reps": 20,
+          "total_volume_kg": 181.4,
+          "total_volume_lbs": 400.0,
+          "max_weight_kg": 9.071858188712795,
+          "max_weight_lbs": 20.0
         }
       ]
     }
