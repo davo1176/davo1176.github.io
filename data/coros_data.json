@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T15:52:13Z",
+  "last_updated": "2026-12-06T15:53:46Z",
   "source": "coros_training_hub",
   "athlete_stats": {
     "total_activities": 365,
@@ -8043,18 +8043,6 @@
   ],
   "training_days": [
     {
-      "date": "2026-09-13",
-      "resting_hr": 50,
-      "test_resting_hr": 50,
-      "training_load": 0,
-      "fatigue_rate": 15.0,
-      "fatigue_rate_new": -27.0,
-      "base_fitness": 27.0,
-      "acute_load": 16.0,
-      "chronic_load": 43.0,
-      "training_load_ratio": 0.37
-    },
-    {
       "date": "2026-09-14",
       "resting_hr": 51,
       "test_resting_hr": 48,
@@ -9040,6 +9028,18 @@
     },
     {
       "date": "2026-12-05",
+      "resting_hr": null,
+      "test_resting_hr": null,
+      "training_load": 0,
+      "fatigue_rate": 0.0,
+      "fatigue_rate_new": -43.0,
+      "base_fitness": 43.0,
+      "acute_load": 0.0,
+      "chronic_load": 43.0,
+      "training_load_ratio": 0.0
+    },
+    {
+      "date": "2026-12-06",
       "resting_hr": null,
       "test_resting_hr": null,
       "training_load": 0,
