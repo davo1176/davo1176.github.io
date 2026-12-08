@@ -1,30 +1,30 @@
 {
-  "last_updated": "2026-12-07T20:33:00Z",
+  "last_updated": "2026-12-08T19:20:57Z",
   "source": "hevy",
   "athlete_stats": {
-    "total_workouts": 198,
-    "total_volume_kg": 904346.4,
-    "total_volume_lbs": 1993740.2,
-    "total_sets": 3982,
-    "total_reps": 38779,
-    "total_duration_seconds": 518256,
-    "total_duration_display": "143h 57m",
-    "total_prs": 274,
+    "total_workouts": 199,
+    "total_volume_kg": 908190.6,
+    "total_volume_lbs": 2002215.2,
+    "total_sets": 3998,
+    "total_reps": 38944,
+    "total_duration_seconds": 520552,
+    "total_duration_display": "144h 35m",
+    "total_prs": 276,
     "muscle_group_sets": {
       "full_body": 149,
       "chest": 793,
-      "triceps": 1117,
+      "triceps": 1120,
       "shoulders": 1245,
       "abdominals": 172,
       "glutes": 128,
       "hamstrings": 174,
       "quadriceps": 167,
       "lower_back": 20,
-      "upper_back": 1031,
-      "lats": 982,
+      "upper_back": 1038,
+      "lats": 992,
       "traps": 180,
-      "biceps": 1610,
-      "forearms": 1082,
+      "biceps": 1623,
+      "forearms": 1092,
       "neck": 145,
       "calves": 56,
       "abductors": 3,
@@ -64,7 +64,7 @@
       "Push but like barely": 1,
       "Afternoon workout \ud83d\udcaa": 1,
       "Back at lunch": 1,
-      "Back n Biceps": 10,
+      "Back n Biceps": 11,
       "Back n Biceps w Roommate": 1
     }
   },
@@ -71015,6 +71015,289 @@
           "total_volume_lbs": 330.0,
           "max_weight_kg": 4.535929094356398,
           "max_weight_lbs": 10.0
+        }
+      ]
+    },
+    {
+      "id": "8ae057db-51b5-499b-967c-08374b33b6ab",
+      "name": "Back n Biceps",
+      "date": "2026-12-07",
+      "year": 2026,
+      "month": 12,
+      "day_of_week": "Monday",
+      "start_time": "2026-12-07T21:48:59",
+      "end_time": "2026-12-07T22:27:15",
+      "duration_seconds": 2296,
+      "duration_display": "38m 16s",
+      "exercise_count": 5,
+      "total_sets": 16,
+      "total_reps": 165,
+      "total_volume_kg": 3844.2,
+      "total_volume_lbs": 8475.0,
+      "pr_count": 2,
+      "muscle_groups_hit": {
+        "lats": 10,
+        "upper_back": 7,
+        "biceps": 13,
+        "forearms": 10,
+        "triceps": 3
+      },
+      "exercises": [
+        {
+          "title": "Lat Pulldown (Cable)",
+          "muscle_group": "lats",
+          "other_muscles": [
+            "upper_back",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 45.35929094356398,
+              "weight_lbs": 100.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": [
+                {
+                  "type": "best_volume",
+                  "value": 589.6707822663317
+                },
+                {
+                  "type": "best_1rm",
+                  "value": 78.62277096884422
+                }
+              ]
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 4,
+          "total_reps": 40,
+          "total_volume_kg": 2222.6,
+          "total_volume_lbs": 4900.0,
+          "max_weight_kg": 58.96707822663317,
+          "max_weight_lbs": 130.0
+        },
+        {
+          "title": "T Bar Row",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 11.339822735890994,
+              "weight_lbs": 25.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 22.67964547178199,
+              "weight_lbs": 50.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 22.67964547178199,
+              "weight_lbs": 50.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 567.0,
+          "total_volume_lbs": 1250.0,
+          "max_weight_kg": 22.67964547178199,
+          "max_weight_lbs": 50.0
+        },
+        {
+          "title": "Straight Arm Lat Pulldown (Cable)",
+          "muscle_group": "lats",
+          "other_muscles": [
+            "triceps"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 15.87575183024739,
+              "weight_lbs": 35.0,
+              "reps": 15,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 20.41168092460379,
+              "weight_lbs": 45.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 20.41168092460379,
+              "weight_lbs": 45.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 35,
+          "total_volume_kg": 646.4,
+          "total_volume_lbs": 1425.0,
+          "max_weight_kg": 20.41168092460379,
+          "max_weight_lbs": 45.0
+        },
+        {
+          "title": "Seated Incline Curl (Dumbbell)",
+          "muscle_group": "biceps",
+          "other_muscles": [],
+          "equipment_category": "dumbbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 204.1,
+          "total_volume_lbs": 450.0,
+          "max_weight_kg": 6.8038936415345965,
+          "max_weight_lbs": 15.0
+        },
+        {
+          "title": "Seated Incline Hammer Curl (Dumbbell)",
+          "muscle_group": "biceps",
+          "other_muscles": [
+            "forearms"
+          ],
+          "equipment_category": "dumbbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 6.8038936415345965,
+              "weight_lbs": 15.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 204.1,
+          "total_volume_lbs": 450.0,
+          "max_weight_kg": 6.8038936415345965,
+          "max_weight_lbs": 15.0
         }
       ]
     }
