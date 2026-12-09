@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-08T19:20:57Z",
+  "last_updated": "2026-12-09T22:07:47Z",
   "source": "hevy",
   "athlete_stats": {
-    "total_workouts": 199,
-    "total_volume_kg": 908190.6,
-    "total_volume_lbs": 2002215.2,
-    "total_sets": 3998,
-    "total_reps": 38944,
-    "total_duration_seconds": 520552,
-    "total_duration_display": "144h 35m",
-    "total_prs": 276,
+    "total_workouts": 200,
+    "total_volume_kg": 912764.2,
+    "total_volume_lbs": 2012298.2,
+    "total_sets": 4011,
+    "total_reps": 39083,
+    "total_duration_seconds": 522945,
+    "total_duration_display": "145h 15m",
+    "total_prs": 277,
     "muscle_group_sets": {
       "full_body": 149,
-      "chest": 793,
-      "triceps": 1120,
-      "shoulders": 1245,
+      "chest": 803,
+      "triceps": 1127,
+      "shoulders": 1255,
       "abdominals": 172,
       "glutes": 128,
       "hamstrings": 174,
@@ -32,7 +32,7 @@
       "cardio": 1
     },
     "workout_name_counts": {
-      "Push": 77,
+      "Push": 78,
       "Pull": 67,
       "Delts / Back": 1,
       "Pull - quickly during lunch": 1,
@@ -71298,6 +71298,242 @@
           "total_volume_lbs": 450.0,
           "max_weight_kg": 6.8038936415345965,
           "max_weight_lbs": 15.0
+        }
+      ]
+    },
+    {
+      "id": "06fe6189-28cb-471e-a817-4b56ef10189f",
+      "name": "Push",
+      "date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "day_of_week": "Wednesday",
+      "start_time": "2026-12-09T18:18:08",
+      "end_time": "2026-12-09T18:58:01",
+      "duration_seconds": 2393,
+      "duration_display": "39m 53s",
+      "exercise_count": 4,
+      "total_sets": 13,
+      "total_reps": 139,
+      "total_volume_kg": 4573.6,
+      "total_volume_lbs": 10083.1,
+      "pr_count": 1,
+      "muscle_groups_hit": {
+        "chest": 10,
+        "triceps": 7,
+        "shoulders": 10
+      },
+      "exercises": [
+        {
+          "title": "Bench Press (Barbell)",
+          "muscle_group": "chest",
+          "other_muscles": [
+            "triceps",
+            "shoulders"
+          ],
+          "equipment_category": "barbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "warmup",
+              "weight_kg": 49.99954640709057,
+              "weight_lbs": 110.2,
+              "reps": 15,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 83.91468824559335,
+              "weight_lbs": 185.0,
+              "reps": 5,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": [
+                {
+                  "type": "best_weight",
+                  "value": 83.91468824559335
+                }
+              ]
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 27,
+          "total_volume_kg": 1766.7,
+          "total_volume_lbs": 3895.0,
+          "max_weight_kg": 83.91468824559335,
+          "max_weight_lbs": 185.0
+        },
+        {
+          "title": "Incline Bench Press (Barbell)",
+          "muscle_group": "chest",
+          "other_muscles": [
+            "triceps",
+            "shoulders"
+          ],
+          "equipment_category": "barbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 43.091326396385774,
+              "weight_lbs": 95.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 52.16318458509857,
+              "weight_lbs": 115.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 4,
+          "total_reps": 40,
+          "total_volume_kg": 2177.2,
+          "total_volume_lbs": 4800.0,
+          "max_weight_kg": 61.235042773811365,
+          "max_weight_lbs": 135.0
+        },
+        {
+          "title": "Cable Fly Crossovers",
+          "muscle_group": "chest",
+          "other_muscles": [],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 12.50102058404623,
+              "weight_lbs": 27.6,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 12.50102058404623,
+              "weight_lbs": 27.6,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 15.000317515036606,
+              "weight_lbs": 33.1,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 36,
+          "total_volume_kg": 480.0,
+          "total_volume_lbs": 1058.3,
+          "max_weight_kg": 15.000317515036606,
+          "max_weight_lbs": 33.1
+        },
+        {
+          "title": "Lateral Raise (Dumbbell)",
+          "muscle_group": "shoulders",
+          "other_muscles": [],
+          "equipment_category": "dumbbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 3.4019468207672983,
+              "weight_lbs": 7.5,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 4.535929094356398,
+              "weight_lbs": 10.0,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 4.535929094356398,
+              "weight_lbs": 10.0,
+              "reps": 12,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 36,
+          "total_volume_kg": 149.7,
+          "total_volume_lbs": 330.0,
+          "max_weight_kg": 4.535929094356398,
+          "max_weight_lbs": 10.0
         }
       ]
     }
