@@ -1,30 +1,30 @@
 {
-  "last_updated": "2026-12-12T00:13:04Z",
+  "last_updated": "2026-12-12T22:56:23Z",
   "source": "hevy",
   "athlete_stats": {
-    "total_workouts": 200,
-    "total_volume_kg": 912764.2,
-    "total_volume_lbs": 2012298.2,
-    "total_sets": 4011,
-    "total_reps": 39083,
-    "total_duration_seconds": 522945,
-    "total_duration_display": "145h 15m",
-    "total_prs": 277,
+    "total_workouts": 201,
+    "total_volume_kg": 916810.3,
+    "total_volume_lbs": 2021218.3,
+    "total_sets": 4022,
+    "total_reps": 39185,
+    "total_duration_seconds": 526720,
+    "total_duration_display": "146h 18m",
+    "total_prs": 279,
     "muscle_group_sets": {
       "full_body": 149,
       "chest": 803,
-      "triceps": 1127,
+      "triceps": 1129,
       "shoulders": 1255,
       "abdominals": 172,
       "glutes": 128,
       "hamstrings": 174,
       "quadriceps": 167,
       "lower_back": 20,
-      "upper_back": 1038,
-      "lats": 992,
-      "traps": 180,
-      "biceps": 1623,
-      "forearms": 1092,
+      "upper_back": 1047,
+      "lats": 1003,
+      "traps": 183,
+      "biceps": 1632,
+      "forearms": 1101,
       "neck": 145,
       "calves": 56,
       "abductors": 3,
@@ -64,7 +64,7 @@
       "Push but like barely": 1,
       "Afternoon workout \ud83d\udcaa": 1,
       "Back at lunch": 1,
-      "Back n Biceps": 11,
+      "Back n Biceps": 12,
       "Back n Biceps w Roommate": 1
     }
   },
@@ -71534,6 +71534,228 @@
           "total_volume_lbs": 330.0,
           "max_weight_kg": 4.535929094356398,
           "max_weight_lbs": 10.0
+        }
+      ]
+    },
+    {
+      "id": "6cbf98dd-519b-499a-9a3c-c50475ad95c1",
+      "name": "Back n Biceps",
+      "date": "2026-12-12",
+      "year": 2026,
+      "month": 12,
+      "day_of_week": "Saturday",
+      "start_time": "2026-12-12T21:14:04",
+      "end_time": "2026-12-12T22:16:59",
+      "duration_seconds": 3775,
+      "duration_display": "1h 2m",
+      "exercise_count": 4,
+      "total_sets": 11,
+      "total_reps": 102,
+      "total_volume_kg": 4046.1,
+      "total_volume_lbs": 8920.1,
+      "pr_count": 2,
+      "muscle_groups_hit": {
+        "upper_back": 9,
+        "lats": 11,
+        "biceps": 9,
+        "forearms": 9,
+        "traps": 3,
+        "triceps": 2
+      },
+      "exercises": [
+        {
+          "title": "Bent Over Row (Barbell)",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "barbell",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 61.235042773811365,
+              "weight_lbs": 135.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 83.91468824559335,
+              "weight_lbs": 185.0,
+              "reps": 7,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": [
+                {
+                  "type": "best_weight",
+                  "value": 83.91468824559335
+                },
+                {
+                  "type": "best_1rm",
+                  "value": 101.10203403083536
+                }
+              ]
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 70.30690096252415,
+              "weight_lbs": 155.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 27,
+          "total_volume_kg": 1902.8,
+          "total_volume_lbs": 4195.0,
+          "max_weight_kg": 83.91468824559335,
+          "max_weight_lbs": 185.0
+        },
+        {
+          "title": "Pull Up",
+          "muscle_group": "lats",
+          "other_muscles": [
+            "upper_back",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "reps_only",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 8,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 7,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 0,
+              "weight_lbs": 0.0,
+              "reps": 5,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 20,
+          "total_volume_kg": 0,
+          "total_volume_lbs": 0.0,
+          "max_weight_kg": 0,
+          "max_weight_lbs": 0.0
+        },
+        {
+          "title": "Seated Cable Row - Bar Wide Grip",
+          "muscle_group": "upper_back",
+          "other_muscles": [
+            "lats",
+            "traps",
+            "biceps",
+            "forearms"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 52.16318458509857,
+              "weight_lbs": 115.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 58.96707822663317,
+              "weight_lbs": 130.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 3,
+          "total_reps": 30,
+          "total_volume_kg": 1701.0,
+          "total_volume_lbs": 3750.0,
+          "max_weight_kg": 58.96707822663317,
+          "max_weight_lbs": 130.0
+        },
+        {
+          "title": "Straight Arm Lat Pulldown (Cable)",
+          "muscle_group": "lats",
+          "other_muscles": [
+            "triceps"
+          ],
+          "equipment_category": "machine",
+          "exercise_type": "weight_reps",
+          "sets": [
+            {
+              "indicator": "normal",
+              "weight_kg": 15.87575183024739,
+              "weight_lbs": 35.0,
+              "reps": 15,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            },
+            {
+              "indicator": "normal",
+              "weight_kg": 20.41168092460379,
+              "weight_lbs": 45.0,
+              "reps": 10,
+              "rpe": null,
+              "duration_seconds": null,
+              "distance_meters": null,
+              "prs": []
+            }
+          ],
+          "working_set_count": 2,
+          "total_reps": 25,
+          "total_volume_kg": 442.3,
+          "total_volume_lbs": 975.0,
+          "max_weight_kg": 20.41168092460379,
+          "max_weight_lbs": 45.0
         }
       ]
     }
